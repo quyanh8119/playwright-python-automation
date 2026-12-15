@@ -23,5 +23,3 @@ python -m venv venv
 pip install -r requirements.txt
 playwright install
 4. Run the Playwright tests locally
-
-<i>Note: the project hasn't finished and needs to be updated for features like Allure report, CI/CD intergration in the future.</i>
